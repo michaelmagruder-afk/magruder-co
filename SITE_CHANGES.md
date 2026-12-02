@@ -4,6 +4,21 @@ Running record of all changes to the production site. Append-only. Each entry: d
 
 ---
 
+## 2026-12-01
+
+### Accuracy pass before sharing the capabilities package
+**What:**
+- `/ai-plan` (both `ai-plan.html` and `ai-plan/index.html`): working sessions 190+ changed to 5,500+, matching the recount logged in the career corpus (ANCHOR-MET-009).
+- `insights/the-record-is-not-the-memory.html`: reconciliation table relabeled the operating expense line "excl. D&A" and set it to ($11,360,000.00), so revenue less COGS and operating expenses equals the stated Reported EBITDA of $6,840,000. Previously the lines summed to $5,040,000 on a page claiming a $0.00 discrepancy.
+- `index.html`: Five Constraints, Manufacturing and quarterly cards now carry the real article titles and the Insights hub descriptions (they had listed titles that do not exist); the benchmark card now names The Q3 AI Budget Trap (July 2026). Proof card 1,976+ archived sessions changed to 5,500+ working sessions. Experience aligned to 25+ years and Publicis Sapient, Razorfish and a global publishing company. Weekend sprint copy now says year-end closeouts instead of Q3.
+- `insights/the-friday-crucible-q4-executive-challenge.html`: credentials aligned to the career corpus (25+ years; led alignment across 200+ initiatives in a $346M portfolio for a $140 billion leading telecommunications provider); intake and delivery table no longer names October dates.
+- `insights/pe-portco-q3-reality-check-strategy-hardening.html`: closing call to action no longer says October reviews are three weeks away.
+- `constraint-01` to `constraint-05`: "before Q3 planning" changed to "before your next planning cycle".
+**Why:** The pages are linked from the capabilities package going to Roger Williams and his network; figures and credentials must match the package and the career corpus.
+**Not changed:** the dated opening lines of the October articles, the Q2 and Q3 briefs (dated quarterly analyses), the HBR and journal review claims, the $1M IP claim, and the Executive Fluency score baselines.
+
+---
+
 ## 2026-09-25
 
 ### Strategic Realignment: Executive Altitude, Outcome Sprint & Decision Gates
